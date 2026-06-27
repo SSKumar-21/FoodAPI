@@ -1,0 +1,302 @@
+[
+  {
+    "id": 1,
+    "name": "🍜 Noodles",
+    "image": "https://i.pinimg.com/1200x/10/2e/bf/102ebf9a1fdc34fe56d052244627b643.jpg",
+    "video": "https://www.youtube.com/results?search_query=veg+noodles+recipe",
+    "ingredients": [
+      "Noodles",
+      "Capsicum",
+      "Carrot",
+      "Cabbage",
+      "Soy Sauce",
+      "Garlic",
+      "Oil"
+    ],
+    "procedure": [
+      "🍳 Boil the noodles until perfectly cooked, drain them, and rinse with cold water to prevent sticking. Heat oil in a wok, sauté garlic until fragrant, then add capsicum, carrots, and cabbage. Stir-fry the vegetables over high heat so they stay crunchy. Add soy sauce and your favorite seasonings before mixing in the noodles. Toss everything thoroughly until every strand is coated with the flavorful sauce, garnish with spring onions if desired, and serve hot for a delicious restaurant-style meal."
+    ],
+    "rating": 4.5,
+    "category": "Chinese",
+    "cookTime": 20,
+    "difficulty": "Easy",
+    "veg": true
+  },
+  {
+    "id": 2,
+    "name": "🍝 Pasta",
+    "image": "https://i.pinimg.com/736x/79/2f/90/792f904f8162b698797d1978f98847dd.jpg",
+    "video": "https://www.youtube.com/results?search_query=white+sauce+pasta+recipe",
+    "ingredients": [
+      "Pasta",
+      "Milk",
+      "Butter",
+      "Cheese",
+      "Garlic",
+      "Oregano"
+    ],
+    "procedure": [
+      "🧈 Boil the pasta until al dente and keep it aside. Melt butter in a pan, sauté garlic, and prepare a creamy white sauce using milk and cheese. Season it with oregano, pepper, and salt before adding the cooked pasta. Stir everything together until every piece is coated in the rich sauce. Garnish with extra cheese and herbs before serving warm."
+    ],
+    "rating": 4.6,
+    "category": "Italian",
+    "cookTime": 25,
+    "difficulty": "Easy",
+    "veg": true
+  },
+  {
+    "id": 3,
+    "name": "🧀 Chili Paneer",
+    "image": "https://i.pinimg.com/736x/cb/94/a5/cb94a50a3ab46cecaae71d171c8d536d.jpg",
+    "video": "https://www.youtube.com/results?search_query=chilli+paneer+recipe",
+    "ingredients": [
+      "Paneer",
+      "Capsicum",
+      "Onion",
+      "Soy Sauce",
+      "Corn Flour",
+      "Garlic"
+    ],
+    "procedure": [
+      "👨‍🍳 Start by preparing all the ingredients and keeping them ready before cooking. Cook the main ingredients carefully while maintaining the correct heat so that the texture and flavor remain perfect. Add the vegetables, spices, and sauces gradually, stirring continuously to combine everything evenly. Allow the dish to cook until the flavors blend together beautifully, taste and adjust the seasoning if required, then garnish with fresh herbs or your preferred topping. Serve this delicious Chili Paneer hot and enjoy it with your favorite accompaniment for the best experience."
+    ],
+    "rating": 4.8,
+    "category": "Chinese",
+    "cookTime": 30,
+    "difficulty": "Medium",
+    "veg": true
+  },
+  {
+    "id": 4,
+    "name": "🥔 Honey Chilli Potato",
+    "image": "https://i.pinimg.com/1200x/82/c2/3b/82c23b04f101b7b14c16ff41c8974cbc.jpg",
+    "video": "https://www.youtube.com/results?search_query=honey+chilli+potato+recipe",
+    "ingredients": [
+      "Potato",
+      "Honey",
+      "Chilli Sauce",
+      "Corn Flour",
+      "Sesame Seeds"
+    ],
+    "procedure": [
+      "👨‍🍳 Start by preparing all the ingredients and keeping them ready before cooking. Cook the main ingredients carefully while maintaining the correct heat so that the texture and flavor remain perfect. Add the vegetables, spices, and sauces gradually, stirring continuously to combine everything evenly. Allow the dish to cook until the flavors blend together beautifully, taste and adjust the seasoning if required, then garnish with fresh herbs or your preferred topping. Serve this delicious Honey Chilli Potato hot and enjoy it with your favorite accompaniment for the best experience."
+    ],
+    "rating": 4.7,
+    "category": "Chinese",
+    "cookTime": 25,
+    "difficulty": "Medium",
+    "veg": true
+  },
+  {
+    "id": 5,
+    "name": "🥟 Spring Roll",
+    "image": "https://i.pinimg.com/736x/a3/93/6d/a3936d93cd79f8bd984e688bc45fe769.jpg",
+    "video": "https://www.youtube.com/results?search_query=veg+spring+roll+recipe",
+    "ingredients": [
+      "Spring Roll Sheets",
+      "Cabbage",
+      "Carrot",
+      "Capsicum",
+      "Soy Sauce"
+    ],
+    "procedure": [
+      "👨‍🍳 Start by preparing all the ingredients and keeping them ready before cooking. Cook the main ingredients carefully while maintaining the correct heat so that the texture and flavor remain perfect. Add the vegetables, spices, and sauces gradually, stirring continuously to combine everything evenly. Allow the dish to cook until the flavors blend together beautifully, taste and adjust the seasoning if required, then garnish with fresh herbs or your preferred topping. Serve this delicious Spring Roll hot and enjoy it with your favorite accompaniment for the best experience."
+    ],
+    "rating": 4.6,
+    "category": "Chinese",
+    "cookTime": 35,
+    "difficulty": "Hard",
+    "veg": true
+  },
+  {
+    "id": 6,
+    "name": "🥟 Momos",
+    "image": "https://i.pinimg.com/1200x/0b/5e/b4/0b5eb439a0fe2c71aa7b427d3402e1ea.jpg",
+    "video": "https://www.youtube.com/results?search_query=veg+momos+recipe",
+    "ingredients": [
+      "Flour",
+      "Cabbage",
+      "Carrot",
+      "Garlic",
+      "Pepper"
+    ],
+    "procedure": [
+      "👨‍🍳 Start by preparing all the ingredients and keeping them ready before cooking. Cook the main ingredients carefully while maintaining the correct heat so that the texture and flavor remain perfect. Add the vegetables, spices, and sauces gradually, stirring continuously to combine everything evenly. Allow the dish to cook until the flavors blend together beautifully, taste and adjust the seasoning if required, then garnish with fresh herbs or your preferred topping. Serve this delicious Momos hot and enjoy it with your favorite accompaniment for the best experience."
+    ],
+    "rating": 4.9,
+    "category": "Chinese",
+    "cookTime": 45,
+    "difficulty": "Hard",
+    "veg": true
+  },
+  {
+    "id": 7,
+    "name": "🧀 Shahi Paneer",
+    "image": "https://i.pinimg.com/736x/49/69/24/496924d5349106c5a672fa0be30419a3.jpg",
+    "video": "https://www.youtube.com/results?search_query=shahi+paneer+recipe",
+    "ingredients": [
+      "Paneer",
+      "Cream",
+      "Cashew",
+      "Tomato",
+      "Butter",
+      "Spices"
+    ],
+    "procedure": [
+      "👨‍🍳 Start by preparing all the ingredients and keeping them ready before cooking. Cook the main ingredients carefully while maintaining the correct heat so that the texture and flavor remain perfect. Add the vegetables, spices, and sauces gradually, stirring continuously to combine everything evenly. Allow the dish to cook until the flavors blend together beautifully, taste and adjust the seasoning if required, then garnish with fresh herbs or your preferred topping. Serve this delicious Shahi Paneer hot and enjoy it with your favorite accompaniment for the best experience."
+    ],
+    "rating": 4.9,
+    "category": "Indian",
+    "cookTime": 40,
+    "difficulty": "Medium",
+    "veg": true
+  },
+  {
+    "id": 8,
+    "name": "🍜 Maggie",
+    "image": "https://i.pinimg.com/736x/77/1b/ac/771bac7030fec25bd7f533b712f23453.jpg",
+    "video": "https://www.youtube.com/results?search_query=masala+maggie+recipe",
+    "ingredients": [
+      "Maggie",
+      "Masala",
+      "Water",
+      "Onion",
+      "Tomato",
+      "Capsicum"
+    ],
+    "procedure": [
+      "👨‍🍳 Start by preparing all the ingredients and keeping them ready before cooking. Cook the main ingredients carefully while maintaining the correct heat so that the texture and flavor remain perfect. Add the vegetables, spices, and sauces gradually, stirring continuously to combine everything evenly. Allow the dish to cook until the flavors blend together beautifully, taste and adjust the seasoning if required, then garnish with fresh herbs or your preferred topping. Serve this delicious Maggie hot and enjoy it with your favorite accompaniment for the best experience."
+    ],
+    "rating": 4.3,
+    "category": "Snacks",
+    "cookTime": 10,
+    "difficulty": "Easy",
+    "veg": true
+  },
+  {
+    "id": 9,
+    "name": "🥪 Sandwich",
+    "image": "https://i.pinimg.com/1200x/c0/7f/d5/c07fd509ed6a0e23950d24360fb54daa.jpg",
+    "video": "https://www.youtube.com/results?search_query=veg+sandwich+recipe",
+    "ingredients": [
+      "Bread",
+      "Butter",
+      "Cheese",
+      "Tomato",
+      "Cucumber",
+      "Potato"
+    ],
+    "procedure": [
+      "👨‍🍳 Start by preparing all the ingredients and keeping them ready before cooking. Cook the main ingredients carefully while maintaining the correct heat so that the texture and flavor remain perfect. Add the vegetables, spices, and sauces gradually, stirring continuously to combine everything evenly. Allow the dish to cook until the flavors blend together beautifully, taste and adjust the seasoning if required, then garnish with fresh herbs or your preferred topping. Serve this delicious Sandwich hot and enjoy it with your favorite accompaniment for the best experience."
+    ],
+    "rating": 4.4,
+    "category": "Snacks",
+    "cookTime": 15,
+    "difficulty": "Easy",
+    "veg": true
+  },
+  {
+    "id": 10,
+    "name": "🍔 Burger",
+    "image": "https://i.pinimg.com/736x/c9/c5/01/c9c5013a47c78dde12d22a8659cdb945.jpg",
+    "video": "https://www.youtube.com/results?search_query=veg+burger+recipe",
+    "ingredients": [
+      "Burger Bun",
+      "Veg Patty",
+      "Cheese",
+      "Lettuce",
+      "Tomato",
+      "Mayonnaise"
+    ],
+    "procedure": [
+      "👨‍🍳 Start by preparing all the ingredients and keeping them ready before cooking. Cook the main ingredients carefully while maintaining the correct heat so that the texture and flavor remain perfect. Add the vegetables, spices, and sauces gradually, stirring continuously to combine everything evenly. Allow the dish to cook until the flavors blend together beautifully, taste and adjust the seasoning if required, then garnish with fresh herbs or your preferred topping. Serve this delicious Burger hot and enjoy it with your favorite accompaniment for the best experience."
+    ],
+    "rating": 4.8,
+    "category": "Fast Food",
+    "cookTime": 20,
+    "difficulty": "Easy",
+    "veg": true
+  },
+  {
+    "id": 11,
+    "name": "🥞 Dosa",
+    "image": "https://i.pinimg.com/736x/f2/19/8d/f2198d6baac063081abfaebd9c889333.jpg",
+    "video": "https://www.youtube.com/results?search_query=masala+dosa+recipe",
+    "ingredients": [
+      "Rice Batter",
+      "Potato",
+      "Onion",
+      "Oil"
+    ],
+    "procedure": [
+      "👨‍🍳 Start by preparing all the ingredients and keeping them ready before cooking. Cook the main ingredients carefully while maintaining the correct heat so that the texture and flavor remain perfect. Add the vegetables, spices, and sauces gradually, stirring continuously to combine everything evenly. Allow the dish to cook until the flavors blend together beautifully, taste and adjust the seasoning if required, then garnish with fresh herbs or your preferred topping. Serve this delicious Dosa hot and enjoy it with your favorite accompaniment for the best experience."
+    ],
+    "rating": 4.9,
+    "category": "South Indian",
+    "cookTime": 30,
+    "difficulty": "Medium",
+    "veg": true
+  },
+  {
+    "id": 12,
+    "name": "🌯 Kabab Paratha",
+    "image": "https://i.pinimg.com/736x/c8/bb/22/c8bb2212fa779c31381385cf34612119.jpg",
+    "video": "https://www.youtube.com/results?search_query=veg+kebab+paratha+recipe",
+    "ingredients": [
+      "Paratha",
+      "Veg Kabab",
+      "Onion",
+      "Mint Chutney"
+    ],
+    "procedure": [
+      "👨‍🍳 Start by preparing all the ingredients and keeping them ready before cooking. Cook the main ingredients carefully while maintaining the correct heat so that the texture and flavor remain perfect. Add the vegetables, spices, and sauces gradually, stirring continuously to combine everything evenly. Allow the dish to cook until the flavors blend together beautifully, taste and adjust the seasoning if required, then garnish with fresh herbs or your preferred topping. Serve this delicious Kabab Paratha hot and enjoy it with your favorite accompaniment for the best experience."
+    ],
+    "rating": 4.5,
+    "category": "Indian",
+    "cookTime": 25,
+    "difficulty": "Medium",
+    "veg": true
+  },
+  {
+    "id": 13,
+    "name": "🍟 French Fries",
+    "image": "https://i.pinimg.com/736x/c3/79/02/c379026d221f0e44b19c69b5eb07f5df.jpg",
+    "video": "https://www.youtube.com/results?search_query=french+fries+recipe",
+    "ingredients": [
+      "Potato",
+      "Oil",
+      "Salt",
+      "Peri Peri Seasoning"
+    ],
+    "procedure": [
+      "👨‍🍳 Start by preparing all the ingredients and keeping them ready before cooking. Cook the main ingredients carefully while maintaining the correct heat so that the texture and flavor remain perfect. Add the vegetables, spices, and sauces gradually, stirring continuously to combine everything evenly. Allow the dish to cook until the flavors blend together beautifully, taste and adjust the seasoning if required, then garnish with fresh herbs or your preferred topping. Serve this delicious French Fries hot and enjoy it with your favorite accompaniment for the best experience."
+    ],
+    "rating": 4.6,
+    "category": "Fast Food",
+    "cookTime": 20,
+    "difficulty": "Easy",
+    "veg": true
+  },
+  {
+    "id": 14,
+    "name": "🥬 Manchurian",
+    "image": "https://i.pinimg.com/736x/c9/c7/ba/c9c7ba331f1d8fcec9d1e0e7e226b5a8.jpg",
+    "video": "https://www.youtube.com/results?search_query=veg+manchurian+recipe",
+    "ingredients": [
+      "Cabbage",
+      "Carrot",
+      "Corn Flour",
+      "Soy Sauce",
+      "Garlic",
+      "Spring Onion"
+    ],
+    "procedure": [
+      "👨‍🍳 Start by preparing all the ingredients and keeping them ready before cooking. Cook the main ingredients carefully while maintaining the correct heat so that the texture and flavor remain perfect. Add the vegetables, spices, and sauces gradually, stirring continuously to combine everything evenly. Allow the dish to cook until the flavors blend together beautifully, taste and adjust the seasoning if required, then garnish with fresh herbs or your preferred topping. Serve this delicious Manchurian hot and enjoy it with your favorite accompaniment for the best experience."
+    ],
+    "rating": 4.8,
+    "category": "Chinese",
+    "cookTime": 35,
+    "difficulty": "Medium",
+    "veg": true
+  }
+]
